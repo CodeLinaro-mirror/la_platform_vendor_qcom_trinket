@@ -15,8 +15,8 @@ persist.rild.nitz_short_ons_2=
 persist.rild.nitz_short_ons_3=
 ril.subscription.types=NV,RUIM
 DEVICE_PROVISIONED=1
-# Set network mode to (T/L/G/W/1X/EVDO, T/G/W/L) for 7+5 mode device on DSDS mode
-ro.telephony.default_network=22,20
+# Set network mode to (T/L/G/W/1X/EVDO, T/L/G/W/1X/EVDO) for 7+7 mode device on DSDS mode
+ro.telephony.default_network=22,22
 
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
@@ -145,12 +145,18 @@ qemu.hw.mainkeys=0
 #Increase cached app limit
 ro.vendor.qti.sys.fw.bg_apps_limit=60
 
+#Expose aux camera for below packages
+vendor.camera.aux.packagelist=org.codeaurora.snapcam
+
+#Whitelisting the below packages
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam
+persist.camera.privapp.list=org.codeaurora.snapcam
+
 #Enable ZRAM
 ro.vendor.qti.config.zram=true
 
 #IOP properties
 vendor.iop.enable_uxe=1
-vendor.iop.enable_prefetch_ofr=1
 
 #Property to enable perf boosts from System Server
 vendor.perf.gestureflingboost.enable=true
