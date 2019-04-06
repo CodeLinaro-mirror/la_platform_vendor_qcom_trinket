@@ -138,6 +138,8 @@ BOARD_VENDOR_KERNEL_MODULES := \
     $(KERNEL_MODULES_OUT)/wil6210.ko \
     $(KERNEL_MODULES_OUT)/msm_11ad_proxy.ko \
     $(KERNEL_MODULES_OUT)/rdbg.ko \
+    $(KERNEL_MODULES_OUT)/mpq-adapter.ko \
+    $(KERNEL_MODULES_OUT)/mpq-dmx-hw-plugin.ko \
 
 TARGET_USES_IOPHAL := true
 TARGET_USES_ION := true
@@ -204,6 +206,9 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 
 #Enable LM
 TARGET_USES_LM := true
+
+#Enable PreKill
+TARGET_ENABLE_PREKILL := true
 
 # Enable QG user space
 PMIC_QG_SUPPORT := true
