@@ -306,4 +306,5 @@ $(call inherit-product, build/make/target/product/product_launched_with_p.mk)
 
 #Property to enable memperfd
 PRODUCT_PROPERTY_OVERRIDES += \
+    ro.vendor.at_library = libqti-at.so\
     vendor.debug.enable.memperfd = true
