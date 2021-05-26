@@ -237,8 +237,9 @@ PRODUCT_PACKAGES += camera.device@3.2-impl
 PRODUCT_PACKAGES += camera.device@1.0-impl
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-impl
 # Enable binderized camera HAL
+ifeq ($(BOARD_SUPPORTS_AUTO_AIS),false)
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service
-
+endif
 # Vibrator
 PRODUCT_PACKAGES += \
     android.hardware.vibrator@1.0-impl \
