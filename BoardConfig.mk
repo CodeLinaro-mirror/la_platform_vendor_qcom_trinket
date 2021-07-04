@@ -17,7 +17,7 @@ BOARD_SUPPORTS_AUTO_AIS := false
 ifeq ($(BOARD_SUPPORTS_AUTO_AIS),true)
 export CONFIG_AUTO_AIS := true
 endif
-BOARD_SUPPORTS_EARLY_INIT := true
+BOARD_SUPPORTS_EARLY_INIT := false
 ifeq ($(BOARD_SUPPORTS_EARLY_INIT),true)
 export CONFIG_EARLY_INIT := true
 endif
