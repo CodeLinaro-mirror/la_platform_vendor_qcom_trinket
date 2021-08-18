@@ -237,9 +237,19 @@ PRODUCT_PACKAGES += camera.device@3.2-impl
 PRODUCT_PACKAGES += camera.device@1.0-impl
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-impl
 # Enable binderized camera HAL
-ifeq ($(BOARD_SUPPORTS_AUTO_AIS),false)
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service
+
+ENABLE_V4L2_CAMERA := true
+ifeq ($(ENABLE_V4L2_CAMERA), true)
+PRODUCT_PACKAGES += v4l2loopback.ko
+
+USE_CAMERA_V4L2_AUTO_HAL := true
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.camera=v4l2
+PRODUCT_PACKAGES += camera.v4l2
+PRODUCT_PACKAGES += ais_v4l2loopback_config.xml
+PRODUCT_PACKAGES += ais_v4l2_proxy
 endif
+
 # Vibrator
 PRODUCT_PACKAGES += \
     android.hardware.vibrator@1.0-impl \
