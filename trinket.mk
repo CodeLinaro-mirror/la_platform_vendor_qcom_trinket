@@ -35,7 +35,6 @@ else ifeq ($(SHIPPING_API_LEVEL),28)
   $(call inherit-product, build/make/target/product/product_launched_with_p.mk)
 endif
 
-
 # For QSSI builds, we skip building the system image. Instead we build the
 # "non-system" images (that we support).
 PRODUCT_BUILD_SYSTEM_IMAGE := false
@@ -309,6 +308,12 @@ ro.crypto.dm_default_key.options_format.version = 2
 
 # Enable incremental FS feature
 PRODUCT_PROPERTY_OVERRIDES += ro.incremental.enable=1
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.soc.manufacturer=QTI
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.soc.model=SM6125
 
 ENABLE_VENDOR_RIL_SERVICE := true
 
