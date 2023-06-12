@@ -36,6 +36,7 @@ media.stagefright.enable-aac=true
 media.stagefright.enable-qcp=true
 media.stagefright.enable-fma2dp=true
 media.stagefright.enable-scan=true
+media.stagefright.thumbnail.prefer_hw_codecs=true
 mmp.enable.3g2=true
 media.aac_51_output_enabled=true
 media.settings.xml=/vendor/etc/media_profiles_vendor.xml
@@ -48,10 +49,19 @@ persist.mm.enable.prefetch=true
 # system props for the data modules
 #
 ro.vendor.use_data_netmgrd=true
+persist.data.netmgrd.qos.enable=true
 persist.vendor.data.mode=concurrent
 
 #system props for time-services
 persist.timed.enable=true
+
+#
+# system prop for opengles version
+#
+# 196608 is decimal for 0x30000 to report version 3
+# 196609 is decimal for 0x30001 to report version 3.1
+# 196610 is decimal for 0x30002 to report version 3.2
+ro.opengles.version=196610
 
 # system property for maximum number of HFP client connections
 bt.max.hfpclient.connections=1
@@ -66,7 +76,7 @@ telephony.lteOnCdmaDevice=1
 persist.fuse_sdcard=true
 
 #system prop for Bluetooth SOC type
-vendor.bluetooth.soc=cherokee
+vendor.bluetooth.soc=hastings
 ro.bluetooth.library_name=libbluetooth_qti.so
 persist.vendor.btstack.enable.splita2dp=true
 persist.vendor.btstack.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac
@@ -87,6 +97,14 @@ persist.audio.fluence.voicerec=false
 persist.audio.fluence.speaker=true
 
 #system prop for RmNet Data
+persist.rmnet.data.enable=true
+persist.data.wda.enable=true
+persist.data.df.dl_mode=5
+persist.data.df.ul_mode=5
+persist.data.df.agg.dl_pkt=10
+persist.data.df.agg.dl_size=4096
+persist.data.df.mux_count=8
+persist.data.df.iwlan_mux=9
 persist.data.df.dev_name=rmnet_usb0
 
 #property to enable user to access Google WFD settings
@@ -118,9 +136,6 @@ sys.qca1530=detect
 #Enable stm events
 persist.debug.coresight.config=stm-events
 
-#Enable virtual display.
-debug.sf.enable_hwc_vds=1
-
 #hwui properties
 ro.hwui.texture_cache_size=72
 ro.hwui.layer_cache_size=48
@@ -137,13 +152,14 @@ ro.hwui.text_large_cache_height=1024
 config.disable_rtt=true
 
 #Bringup properties
-persist.radio.atfwd.start=false
+persist.sys.force_sw_gles=1
+persist.vendor.radio.atfwd.start=true
 ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 
+#Enable ULMK properties
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=15
+
 #Expose aux camera for below packages
 vendor.camera.aux.packagelist=org.codeaurora.snapcam
-
-#Whitelisting the below packages
-persist.vendor.camera.privapp.list=org.codeaurora.snapcam
-persist.camera.privapp.list=org.codeaurora.snapcam
