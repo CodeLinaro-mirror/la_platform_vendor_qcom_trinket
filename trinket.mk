@@ -334,6 +334,12 @@ PRODUCT_PACKAGES += android.hardware.lights-service.qti
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.netflix.bsp_rev=Q6125-17995-1
 
+#------------------------
+# location specific
+#------------------------
+FEATURE_SLIM_AP := false
+FEATURE_GPS_LOC_QSH := false
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
