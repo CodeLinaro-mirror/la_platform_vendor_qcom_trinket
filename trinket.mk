@@ -508,6 +508,12 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 PRODUCT_PROPERTY_OVERRIDES += \
         persist.sys.hdmi.keep_awake=false
 
+#------------------------
+# location specific
+#------------------------
+FEATURE_SLIM_AP := false
+FEATURE_GPS_LOC_QSH := false
+
 ###################################################################################
 # This is the End of target.mk file.
 # Now, Pickup other split product.mk files:
