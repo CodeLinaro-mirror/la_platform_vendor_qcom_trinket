@@ -33,6 +33,14 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
 
 <manifest version="1.0" type="device" target-level="7">
     <!-- CapabilityConfigStore HAL Service  -->
+    <hal format="aidl">
+        <name>android.hardware.power</name>
+        <version>3</version>
+        <interface>
+            <name>IPower</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
     <hal format="hidl">
         <name>vendor.qti.hardware.capabilityconfigstore</name>
         <transport>hwbinder</transport>
