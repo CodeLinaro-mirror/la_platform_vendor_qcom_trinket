@@ -594,14 +594,4 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
             <instance>MwqemAdapter</instance>
         </interface>
     </hal>
-    <!-- HDMI CEC HAL service -->
-    <hal format="hidl">
-        <name>android.hardware.tv.cec</name>
-        <transport>hwbinder</transport>
-        <version>1.0</version>
-        <interface>
-            <name>IHdmiCec</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
 </manifest>
