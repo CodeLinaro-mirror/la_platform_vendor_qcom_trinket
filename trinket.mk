@@ -99,6 +99,9 @@ SYSTEMEXT_SEPARATE_PARTITION_ENABLE := true
 
 TARGET_USES_QMAA := true
 
+#Need to Disable below flag when Keymint is Enabled
+TARGET_ENABLE_KEYMASTER_4_1 := true
+
 #QMAA flag which is set to incorporate any generic dependencies
 #required for the boot to UI flow in a QMAA enabled target.
 #Set to false when all target level depenencies are met with
@@ -131,7 +134,7 @@ TARGET_USES_QMAA_OVERRIDE_MSM_BUS_MODULE := true
 TARGET_USES_QMAA_OVERRIDE_KERNEL_TESTS_INTERNAL := true
 TARGET_USES_QMAA_OVERRIDE_MSMIRQBALANCE := true
 TARGET_USES_QMAA_OVERRIDE_DRM    := true
-TARGET_USES_QMAA_OVERRIDE_KMGK := false
+TARGET_USES_QMAA_OVERRIDE_KMGK := true
 TARGET_USES_QMAA_OVERRIDE_VPP := true
 TARGET_USES_QMAA_OVERRIDE_GP := true
 TARGET_USES_QMAA_OVERRIDE_BIOMETRICS := true
