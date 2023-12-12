@@ -211,7 +211,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
         </interface>
     </hal>
    <!-- IMS UCE Service -->
-   <!--hal format="hidl">
+   <hal format="hidl">
        <name>com.qualcomm.qti.uceservice</name>
        <transport>hwbinder</transport>
        <version>2.3</version>
@@ -219,7 +219,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
          <name>IUceService</name>
          <instance>com.qualcomm.qti.uceservice</instance>
        </interface>
-   </hal-->
+   </hal>
    <!-- IMS callinfo Service -->
    <hal format="hidl">
        <name>vendor.qti.ims.callinfo</name>
@@ -249,7 +249,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
          <instance>default</instance>
        </interface>
    </hal>
-   <!--hal format="hidl">
+   <hal format="hidl">
         <name>vendor.qti.data.factory</name>
         <transport>hwbinder</transport>
         <version>2.2</version>
@@ -257,7 +257,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
             <name>IFactory</name>
             <instance>default</instance>
         </interface>
-    </hal-->
+    </hal>
     <!-- Tether Offload -->
     <hal format="hidl">
       <name>android.hardware.tetheroffload.config</name>
