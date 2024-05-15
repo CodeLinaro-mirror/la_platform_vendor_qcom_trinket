@@ -101,6 +101,16 @@ SPDX-License-Identifier: BSD-3-Clause-Clear.
             <instance>vppService</instance>
         </interface>
     </hal>
+    <!-- QConfig HAL Service -->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.qconfig</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IQConfig</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
     <!-- DSP Service -->
     <hal format="hidl">
         <name>vendor.qti.hardware.dsp</name>

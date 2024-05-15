@@ -25,10 +25,6 @@ endif
 # <empty>: default from kernel
 TARGET_CONSOLE_ENABLED ?=
 
-# Set GRF/Vendor freeze properties
-BOARD_SHIPPING_API_LEVEL := 33
-BOARD_API_LEVEL := 33
-
 # Set SoC manufacturer property
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.soc.manufacturer=QTI
@@ -373,6 +369,7 @@ PRODUCT_PACKAGES += camera.device@1.0-impl
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-impl
 # Enable binderized camera HAL
 PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service
+PRODUCT_PACKAGES += android.hardware.camera.provider@2.4-service.rc
 
 CAM_BRINGUP_NEW_SP :=true
 
