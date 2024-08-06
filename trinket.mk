@@ -232,6 +232,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
     vendor.qcom.bluetooth.soc=rome \
 	ro.sf.lcd_density=560
 
+# Bluetooth IBS configuration
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.vendor.service.bdroid.sibs=false
+
 
 TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
 
