@@ -95,9 +95,6 @@ SYSTEMEXT_SEPARATE_PARTITION_ENABLE := true
 
 TARGET_USES_QMAA := true
 
-#Need to Disable below flag when Keymint is Enabled
-TARGET_ENABLE_KEYMASTER_4_1 := true
-
 #QMAA flag which is set to incorporate any generic dependencies
 #required for the boot to UI flow in a QMAA enabled target.
 #Set to false when all target level depenencies are met with
