@@ -342,6 +342,10 @@ PRODUCT_HOST_PACKAGES += \
 # MSM IRQ Balancer configuration file
 PRODUCT_COPY_FILES += device/qcom/trinket/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf
 
+# Add script init.qcom.bt.sh for bt device detecting.
+PRODUCT_COPY_FILES += device/qcom/trinket/init.qcom.bt.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.bt.sh
+PRODUCT_PACKAGES += init.qcom.bt.sh
+
 # QRTR related packages
 PRODUCT_PACKAGES += qrtr-ns
 PRODUCT_PACKAGES += qrtr-lookup

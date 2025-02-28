@@ -27,7 +27,7 @@
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #
 #Changes from Qualcomm Innovation Center are provided under the following license:
-#Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+#Copyright (c) 2023, 2025 Qualcomm Innovation Center, Inc. All rights reserved.
 #SPDX-License-Identifier: BSD-3-Clause-Clear
 #
 
@@ -89,6 +89,7 @@ on boot
     chown cameraserver cameraserver /dev/cpuset/camera-daemon/tasks
     chmod 0660 /dev/cpuset/camera-daemon/tasks
     start wlan_multiko
+    start bt_ko
 
 on property:vendor.display.lcd_density=640
    setprop dalvik.vm.heapgrowthlimit 512m
@@ -108,12 +109,17 @@ on property:vendor.display.lcd_density=160
 on boot && property:persist.vendor.usb.controller.default=*
     setprop vendor.usb.controller ${persist.vendor.usb.controller.default}
 
-
 on charger
     start vendor.power_off_alarm
     setprop sys.usb.configfs 1
 
 service wlan_multiko /vendor/bin/init.qcom.wlan.sh
+    user root
+    group root
+    disabled
+    oneshot
+
+service bt_ko /vendor/bin/init.qcom.bt.sh
     user root
     group root
     disabled
