@@ -113,6 +113,9 @@ on charger
     start vendor.power_off_alarm
     setprop sys.usb.configfs 1
 
+on property:sys.boot_completed=1
+    write /dev/kmsg "boot_kpi: K - USER Android Boot Complete"
+
 service wlan_multiko /vendor/bin/init.qcom.wlan.sh
     user root
     group root
