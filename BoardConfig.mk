@@ -157,6 +157,10 @@ TARGET_USES_NEW_ION_API :=true
 
 BOARD_KERNEL_CMDLINE := lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=2048 loop.max_part=7 cgroup.memory=nokmem,nosocket reboot=panic_warm
 
+# Disable all the memory dumps for debugging memory issues. This flag causes device to slow down.
+# Hence, disabling in debug build.
+BOARD_KERNEL_CMDLINE += slub_debug=0 stack_depot_disable=on page_owner=off
+
 BOARD_BOOTCONFIG := androidboot.hardware=qcom androidboot.memcg=1 androidboot.usbcontroller=4e00000.dwc3 androidboot.load_modules_parallel=true
 
 BOARD_EGL_CFG := device/qcom/$(TARGET_BOARD_PLATFORM)/egl.cfg
