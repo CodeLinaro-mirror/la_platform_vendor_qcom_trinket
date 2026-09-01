@@ -235,6 +235,10 @@ TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
 SHIPPING_API_LEVEL := 33
 PRODUCT_SHIPPING_API_LEVEL := 33
 
+# Set GRF/Vendor freeze properties
+BOARD_SHIPPING_API_LEVEL := 33
+BOARD_API_LEVEL := 33
+
 ###########
 # Set kernel version and ion flags
 TARGET_KERNEL_VERSION := 5.15
